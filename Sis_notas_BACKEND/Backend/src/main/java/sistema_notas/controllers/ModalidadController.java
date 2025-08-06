@@ -2,14 +2,12 @@ package sistema_notas.controllers;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
-import sistema_notas.entities.Materia;
-import sistema_notas.entities.Modalidad;
-import sistema_notas.services.MateriaService;
+import sistema_notas.models.entity.Modalidad;
 import sistema_notas.services.ModalidadService;
 
 import java.util.List;
 
-@RestController
+//@RestController
 @RequestMapping("/api/modalidad")
 
 public class ModalidadController {

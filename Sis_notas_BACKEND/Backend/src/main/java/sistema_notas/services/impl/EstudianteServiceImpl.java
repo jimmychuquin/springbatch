@@ -3,7 +3,7 @@ package sistema_notas.services.impl;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-import sistema_notas.entities.Estudiante;
+import sistema_notas.models.entity.Estudiante;
 import sistema_notas.repositories.EstudianteRepository;
 import sistema_notas.services.EstudianteService;
 

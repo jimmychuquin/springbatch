@@ -2,15 +2,14 @@ package sistema_notas.controllers;
 
 
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.stereotype.Controller;
-import org.springframework.ui.Model;
+
 import org.springframework.web.bind.annotation.*;
-import sistema_notas.entities.Estudiante;
+import sistema_notas.models.entity.Estudiante;
 import sistema_notas.services.EstudianteService;
 
 import java.util.List;
 
-@RestController
+//@RestController
 @RequestMapping("/api/estudiante")
 @CrossOrigin("*")
 

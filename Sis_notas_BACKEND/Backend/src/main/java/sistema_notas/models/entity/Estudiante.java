@@ -1,11 +1,10 @@
-package sistema_notas.entities;
+package sistema_notas.models.entity;
 
-import com.fasterxml.jackson.annotation.JsonBackReference;
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-import org.springframework.boot.autoconfigure.web.WebProperties;
 
 import java.util.List;
 
@@ -25,7 +24,7 @@ public class Estudiante {
 
     //LA RELACION CON LA TABLA NOTAS
     @OneToMany(mappedBy = "estudiante")
-    @JsonBackReference
+    @JsonManagedReference(value = "estudiante-notas")
     private List<Notas> notas;
 
 }

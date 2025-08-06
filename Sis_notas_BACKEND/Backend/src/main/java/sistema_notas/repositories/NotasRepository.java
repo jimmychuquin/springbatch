@@ -3,7 +3,7 @@ package sistema_notas.repositories;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.stereotype.Repository;
-import sistema_notas.entities.Notas;
+import sistema_notas.models.entity.Notas;
 import java.util.Optional;
 
 

@@ -1,17 +1,15 @@
 package sistema_notas.controllers;
 
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
 
-import sistema_notas.entities.Materia;
-import sistema_notas.services.EstudianteService;
+import sistema_notas.models.entity.Materia;
 import sistema_notas.services.MateriaService;
 
 import java.util.List;
 
 
-@RestController
+//@RestController
 @RequestMapping("/api/materia")
 public class MateriaController {
 

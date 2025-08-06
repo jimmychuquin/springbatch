@@ -3,15 +3,13 @@ package sistema_notas.controllers;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import sistema_notas.entities.Modalidad;
-import sistema_notas.entities.Notas;
-import sistema_notas.services.ModalidadService;
+import sistema_notas.models.entity.Notas;
 import sistema_notas.services.NotasService;
 
 import java.util.List;
 import java.util.Optional;
 
-@RestController
+//@RestController
 @RequestMapping("/api/notas")
 public class NotasController {
 

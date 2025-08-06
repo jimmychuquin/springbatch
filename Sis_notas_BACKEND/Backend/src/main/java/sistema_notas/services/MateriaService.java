@@ -1,6 +1,6 @@
 package sistema_notas.services;
 
-import sistema_notas.entities.Materia;
+import sistema_notas.models.entity.Materia;
 
 import java.util.List;
 

@@ -2,9 +2,7 @@ package sistema_notas.services.impl;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-import sistema_notas.entities.Modalidad;
-import sistema_notas.entities.Notas;
-import sistema_notas.repositories.ModalidadRepository;
+import sistema_notas.models.entity.Notas;
 import sistema_notas.repositories.NotasRepository;
 import sistema_notas.services.NotasService;
 

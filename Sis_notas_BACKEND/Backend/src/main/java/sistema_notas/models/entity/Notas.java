@@ -1,8 +1,6 @@
-package sistema_notas.entities;
+package sistema_notas.models.entity;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
-import com.fasterxml.jackson.annotation.JsonIgnore;
-import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -25,21 +23,21 @@ public class Notas {
 
     @ManyToOne
     @JoinColumn(name = "codigo_est", nullable = false)
-    @JsonManagedReference
+    @JsonBackReference(value = "estudiante-notas")
     private Estudiante estudiante;
 
     @ManyToOne
     @JoinColumn(name = "codigo_mat", nullable = false)
-    @JsonManagedReference
+    @JsonBackReference(value = "materia-notas")
     private Materia materia;
 
     @ManyToOne
     @JoinColumn(name = "codigo_doc", nullable = false)
-    @JsonManagedReference
+    @JsonBackReference(value = "docente-notas")
     private Docente docente;
 
     @ManyToOne
     @JoinColumn(name = "codigo_mod", nullable = false)
-    @JsonManagedReference
+    @JsonBackReference(value = "modalidad-notas")
     private Modalidad modalidad;
 }

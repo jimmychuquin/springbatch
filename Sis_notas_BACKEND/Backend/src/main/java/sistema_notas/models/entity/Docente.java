@@ -1,6 +1,6 @@
-package sistema_notas.entities;
+package sistema_notas.models.entity;
 
-import com.fasterxml.jackson.annotation.JsonBackReference;
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.OneToMany;
@@ -26,7 +26,7 @@ public class Docente {
 
     //LA RELACION CON LA TABLA NOTAS
     @OneToMany(mappedBy = "docente")
-    @JsonBackReference
+    @JsonManagedReference(value = "docente-notas")
     private List<Notas> notas;
 
 }

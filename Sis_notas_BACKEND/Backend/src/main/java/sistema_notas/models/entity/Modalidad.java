@@ -1,6 +1,6 @@
-package sistema_notas.entities;
+package sistema_notas.models.entity;
 
-import com.fasterxml.jackson.annotation.JsonBackReference;
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -22,6 +22,6 @@ public class Modalidad {
     private String descr_mod;
 
     @OneToMany(mappedBy = "modalidad")
-    @JsonBackReference
+    @JsonManagedReference(value = "modalidad-notas")
     private List<Notas> notas;
 }
